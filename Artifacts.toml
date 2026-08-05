@@ -1,127 +1,363 @@
 [[HOHQMesh]]
 arch = "aarch64"
-git-tree-sha1 = "50952f3fccdc08cb93ae6632f6f32a150886a8a4"
+git-tree-sha1 = "740e5f30ad289e53de016ac7fb241487e7611537"
 libgfortran_version = "5.0.0"
 os = "macos"
 
     [[HOHQMesh.download]]
-    sha256 = "b297400894458cca9ddf31b888551a3704309d4a48d0c9cd20773cf53908a6e1"
-    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.5.5+0/HOHQMesh.v1.5.5.aarch64-apple-darwin-libgfortran5.tar.gz"
+    sha256 = "a79a36fb5b725821961dde1b1aa28d30819335148de022dc51102c03bd004181"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.aarch64-apple-darwin-libgfortran5.tar.gz"
 [[HOHQMesh]]
 arch = "aarch64"
-git-tree-sha1 = "3db3b2da9ddc5b01f1b1e163b7d83b2c40318e50"
+git-tree-sha1 = "7cb144af349dff07bffeafa8b6c3bfa394bf4cea"
+libc = "glibc"
+libgfortran_version = "3.0.0"
+os = "linux"
+
+    [[HOHQMesh.download]]
+    sha256 = "4472f0984c6cb09197845f754cbb720f88541c3b1a7c17948de5aa2004e6de7b"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.aarch64-linux-gnu-libgfortran3.tar.gz"
+[[HOHQMesh]]
+arch = "aarch64"
+git-tree-sha1 = "e337b5f7a544ac2c3f98418772b01dd83970d4a4"
+libc = "glibc"
+libgfortran_version = "4.0.0"
+os = "linux"
+
+    [[HOHQMesh.download]]
+    sha256 = "fd5497f841257d4612d3c15f570c107e2ecf44a58a24e2bdcc303ec6119331c9"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.aarch64-linux-gnu-libgfortran4.tar.gz"
+[[HOHQMesh]]
+arch = "aarch64"
+git-tree-sha1 = "9a6a104ecdb6d2baee2a137767f3fcf687a96082"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[HOHQMesh.download]]
-    sha256 = "27238e32b1540c1329e70bfda88f1eeb8981e6c4258c629d2b8e1780e97c4f90"
-    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.5.5+0/HOHQMesh.v1.5.5.aarch64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "4176ec5547111e8bd6c7cc33543552a17e4cc7d760982df87cfd67e83e1eb008"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.aarch64-linux-gnu-libgfortran5.tar.gz"
 [[HOHQMesh]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "51219a9f8a9a5fbec4c8082fb8e186fcf7b57da1"
+git-tree-sha1 = "e2df4916c9ae0a1ca98b3980ad1f57b2482a4883"
+libc = "glibc"
+libgfortran_version = "3.0.0"
+os = "linux"
+
+    [[HOHQMesh.download]]
+    sha256 = "9a8bd2c7a10226d094e3530391999dba93960fa536e0a372d9afb77e83238b2a"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.armv6l-linux-gnueabihf-libgfortran3.tar.gz"
+[[HOHQMesh]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "3eb7303c5fa4df44c566e3ba42f89843ff28707f"
+libc = "glibc"
+libgfortran_version = "4.0.0"
+os = "linux"
+
+    [[HOHQMesh.download]]
+    sha256 = "b61f2a9d354eafdce266887edb5960836b91ca2f14b4f5ba28f55728650d48c7"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.armv6l-linux-gnueabihf-libgfortran4.tar.gz"
+[[HOHQMesh]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "b7597537b8990bbb21ccbb16cca8f41f8c863fbc"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[HOHQMesh.download]]
-    sha256 = "e767e05d47b673851014a94b647b075afae58edb20fc3f5fc76d27deb6b3c188"
-    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.5.5+0/HOHQMesh.v1.5.5.armv6l-linux-gnueabihf-libgfortran5.tar.gz"
+    sha256 = "6ee16870d721195ec6d109ea64839a95de33e05bdae2441e1065a8b94a39da2b"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.armv6l-linux-gnueabihf-libgfortran5.tar.gz"
 [[HOHQMesh]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "3b4e835c75779f377424e39c3084b3eab05b44d9"
+git-tree-sha1 = "23fc19dd7fdc2cf4e1cf88e7e0c00f249cfb5949"
+libc = "glibc"
+libgfortran_version = "3.0.0"
+os = "linux"
+
+    [[HOHQMesh.download]]
+    sha256 = "d44ebdcdec6fef29c7ae0f87aabf5dd0a9a66208f49154542c710992350ed72a"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.armv7l-linux-gnueabihf-libgfortran3.tar.gz"
+[[HOHQMesh]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "31da44c5e9d4b3d312d3283499dbb9a6bdee899a"
+libc = "glibc"
+libgfortran_version = "4.0.0"
+os = "linux"
+
+    [[HOHQMesh.download]]
+    sha256 = "3a08c625f60e622faafe56fd9b285a56c6762f2e29cf0a2a6258213f0754da7d"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.armv7l-linux-gnueabihf-libgfortran4.tar.gz"
+[[HOHQMesh]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "1c52eaf6d6b0cccde0fa5a166d06441f59298d6b"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[HOHQMesh.download]]
-    sha256 = "cfc8d7683f3e42b93254aa498811323ed287a06349dd453851e43b780ec4188f"
-    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.5.5+0/HOHQMesh.v1.5.5.armv7l-linux-gnueabihf-libgfortran5.tar.gz"
+    sha256 = "f4353f4aa0b33e56ae38b2ee0aa9fb800ae548371d6acfb0616918602d913f1b"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.armv7l-linux-gnueabihf-libgfortran5.tar.gz"
 [[HOHQMesh]]
 arch = "i686"
-git-tree-sha1 = "fdf6311194caefe8f62f35b19ca8c8a161322798"
+git-tree-sha1 = "951fdf8a6021f95f483295e6968e076f2e70582f"
+libc = "glibc"
+libgfortran_version = "3.0.0"
+os = "linux"
+
+    [[HOHQMesh.download]]
+    sha256 = "d42cb3bade6d17a4a87e1ec1a0eecb9d008a2a15532db13144e3902038c8a047"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.i686-linux-gnu-libgfortran3.tar.gz"
+[[HOHQMesh]]
+arch = "i686"
+git-tree-sha1 = "bd79cda2422c23d0b3940ace8164380cda7091ea"
+libc = "glibc"
+libgfortran_version = "4.0.0"
+os = "linux"
+
+    [[HOHQMesh.download]]
+    sha256 = "7ab43578d9c08ef80ae27b7d39527491646ef4eb977797bf477e5f3b8ade100b"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.i686-linux-gnu-libgfortran4.tar.gz"
+[[HOHQMesh]]
+arch = "i686"
+git-tree-sha1 = "25c8db1e6f55b40efa7c00f88db7fc894d9438b1"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[HOHQMesh.download]]
-    sha256 = "fde3c18c3d514f3bfdf9e47c9173cbed52401f3c1a53e5e633b2ad86dc6184df"
-    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.5.5+0/HOHQMesh.v1.5.5.i686-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "ea059b2c15995fa541e11a0a0a03dd8fce1e4cd0202b55dc2dbfa95719d2535a"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.i686-linux-gnu-libgfortran5.tar.gz"
 [[HOHQMesh]]
 arch = "i686"
-git-tree-sha1 = "0b16e814774de332501071d29504ab06dde96a11"
+git-tree-sha1 = "4286a080955c13dea7c760417ed39360a24afbff"
+libc = "musl"
+libgfortran_version = "3.0.0"
+os = "linux"
+
+    [[HOHQMesh.download]]
+    sha256 = "d2d00020a1fc75dd54ade5eaabe5e7936b9ff9d59946f2fed9ddff129830d22b"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.i686-linux-musl-libgfortran3.tar.gz"
+[[HOHQMesh]]
+arch = "i686"
+git-tree-sha1 = "cd5583d36c068a86ea8fac9b4ca2e0762bf9bbf2"
+libc = "musl"
+libgfortran_version = "4.0.0"
+os = "linux"
+
+    [[HOHQMesh.download]]
+    sha256 = "f784bfb02353b404ce0c3b47fda27938f54a21368ebdef099d156ffe20758558"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.i686-linux-musl-libgfortran4.tar.gz"
+[[HOHQMesh]]
+arch = "i686"
+git-tree-sha1 = "3e276824644efe544baa9c3c2b53faa1cb346805"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[HOHQMesh.download]]
-    sha256 = "70bdf36476e7a517eb7e44cd029eaeccb7d1a5b1948b1d5aa5ac2c52c9747ab4"
-    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.5.5+0/HOHQMesh.v1.5.5.i686-linux-musl-libgfortran5.tar.gz"
+    sha256 = "e9e65fc1dedf8a7b12a01ec2a9156d5bf3fd0c422aa9092baac7ec130f8428d3"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.i686-linux-musl-libgfortran5.tar.gz"
 [[HOHQMesh]]
 arch = "i686"
-git-tree-sha1 = "94d81522f8d4c3f385a5f8b16db102bed268539e"
+git-tree-sha1 = "f1cced46693104d90c38535f7a0122c7e01f1da8"
+libgfortran_version = "3.0.0"
+os = "windows"
+
+    [[HOHQMesh.download]]
+    sha256 = "74ff6f1a64ccf3da8529f052c2ce81902ac65bdf1a439f60830ba66827d63668"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.i686-w64-mingw32-libgfortran3.tar.gz"
+[[HOHQMesh]]
+arch = "i686"
+git-tree-sha1 = "2be6a3ab3a07babef826e1651a40d79a853a2348"
+libgfortran_version = "4.0.0"
+os = "windows"
+
+    [[HOHQMesh.download]]
+    sha256 = "738101750d1bb2f2968eda92cdc5a8c3862caeb770c2fb459e9a1e3fbcb416d5"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.i686-w64-mingw32-libgfortran4.tar.gz"
+[[HOHQMesh]]
+arch = "i686"
+git-tree-sha1 = "b5e0ebda5670440ba4b557739ef4f716bc018b59"
 libgfortran_version = "5.0.0"
 os = "windows"
 
     [[HOHQMesh.download]]
-    sha256 = "c8733fde242386d632dbaab5679cfe6efd61b529233e9b63d48759731ea57765"
-    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.5.5+0/HOHQMesh.v1.5.5.i686-w64-mingw32-libgfortran5.tar.gz"
+    sha256 = "ddf951bd7fc323fbd835aff6bb70ee3d59d1fbf2a26638098b274779f47ae937"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.i686-w64-mingw32-libgfortran5.tar.gz"
 [[HOHQMesh]]
 arch = "powerpc64le"
-git-tree-sha1 = "58095365c65018587ca3edfb73c411d3ad897af6"
+git-tree-sha1 = "7c303e5afa5c8e0254a3c14abadd0fca1fa63896"
+libc = "glibc"
+libgfortran_version = "3.0.0"
+os = "linux"
+
+    [[HOHQMesh.download]]
+    sha256 = "0daf060963df2a9e8c5d25c11627c762cb5814c1d71650bceca92b35025a4e7b"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.powerpc64le-linux-gnu-libgfortran3.tar.gz"
+[[HOHQMesh]]
+arch = "powerpc64le"
+git-tree-sha1 = "16b7e5a4de620a51cfd5d2deb30792fa9d0988b5"
+libc = "glibc"
+libgfortran_version = "4.0.0"
+os = "linux"
+
+    [[HOHQMesh.download]]
+    sha256 = "83ed62fe4a6304f3e11dd88823bf048a311454a9b737b11d3f959dc0b343409d"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.powerpc64le-linux-gnu-libgfortran4.tar.gz"
+[[HOHQMesh]]
+arch = "powerpc64le"
+git-tree-sha1 = "bb437d9d6169a1ef3b8fbe34c85628c2183e1a2e"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[HOHQMesh.download]]
-    sha256 = "9ad34362a9d3c6773492b3587e3b6bd88e8daa885f76a14852bfa78436a9f5f9"
-    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.5.5+0/HOHQMesh.v1.5.5.powerpc64le-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "33f3f1f814dd1df29c51dc0353ed5e4efb0086a1c3639b8a6adfdd3b38661637"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.powerpc64le-linux-gnu-libgfortran5.tar.gz"
 [[HOHQMesh]]
 arch = "x86_64"
-git-tree-sha1 = "38012c980ffb563015cdb4efea56ff028c9eeb8f"
+git-tree-sha1 = "3f2cf521d3415ab01bf6e358977d80108fb3e0b0"
+libgfortran_version = "3.0.0"
+os = "macos"
+
+    [[HOHQMesh.download]]
+    sha256 = "9b1ff1712427f3e395b6883a14666b340a60ef6907a68d0f00fb88868149c9c6"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.x86_64-apple-darwin-libgfortran3.tar.gz"
+[[HOHQMesh]]
+arch = "x86_64"
+git-tree-sha1 = "39f40ea33f85fdb82388e9ffc4fc646fda305eba"
+libgfortran_version = "4.0.0"
+os = "macos"
+
+    [[HOHQMesh.download]]
+    sha256 = "5e021f922fec2947946566b2b98a79d7347df7f35cae8f2b7bcf0f8fac0e7035"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.x86_64-apple-darwin-libgfortran4.tar.gz"
+[[HOHQMesh]]
+arch = "x86_64"
+git-tree-sha1 = "122964b918fca77ee9100c631c644e947a13bb43"
 libgfortran_version = "5.0.0"
 os = "macos"
 
     [[HOHQMesh.download]]
-    sha256 = "2b60c4e62827fe45ec9d7dc3e237e3a01aa56af70f0a649884b3178b0b130622"
-    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.5.5+0/HOHQMesh.v1.5.5.x86_64-apple-darwin-libgfortran5.tar.gz"
+    sha256 = "9fe170769cbbed2271354e20ca8d8aa2e49b7ffb92046985bca0b81bf9f47030"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.x86_64-apple-darwin-libgfortran5.tar.gz"
 [[HOHQMesh]]
 arch = "x86_64"
-git-tree-sha1 = "b870bb3bebf726d156467fbf3ad81b8b0e9808ee"
+git-tree-sha1 = "d7276eda08ab941617b817d89e34ccf5f94ad17b"
+libc = "glibc"
+libgfortran_version = "3.0.0"
+os = "linux"
+
+    [[HOHQMesh.download]]
+    sha256 = "9d5785f679fe043585af7e9b610b76fd12b68b35b26601a8a72aada66a30ad2e"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.x86_64-linux-gnu-libgfortran3.tar.gz"
+[[HOHQMesh]]
+arch = "x86_64"
+git-tree-sha1 = "492afac3b15e99aaea8666cdd670accc41e17279"
+libc = "glibc"
+libgfortran_version = "4.0.0"
+os = "linux"
+
+    [[HOHQMesh.download]]
+    sha256 = "7f3374ae5401854e22869b6ee91b6cb7fceafbb4ab6aade41a60f0989f5b6522"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.x86_64-linux-gnu-libgfortran4.tar.gz"
+[[HOHQMesh]]
+arch = "x86_64"
+git-tree-sha1 = "4e64311d40419935991d93273988d079b7abc9a2"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[HOHQMesh.download]]
-    sha256 = "553e6413f533ae73db49e927d1c0d549df4fbc7740c8a9f38bf51031af921545"
-    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.5.5+0/HOHQMesh.v1.5.5.x86_64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "d10d4c3388aed5e78615bade56c6274483e156e0e0ba566c2a62f4279d7e0538"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.x86_64-linux-gnu-libgfortran5.tar.gz"
 [[HOHQMesh]]
 arch = "x86_64"
-git-tree-sha1 = "1bf940d1d42e5dea9aa49aa7357b2dd19872e2a8"
+git-tree-sha1 = "3cc63ce0735597605cade4d55b15cff3cac70c6c"
+libc = "musl"
+libgfortran_version = "3.0.0"
+os = "linux"
+
+    [[HOHQMesh.download]]
+    sha256 = "fbdedd95a5d7896e08af0a7ff089b01b2d444c39ee678aad7238ac646ca3ee3e"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.x86_64-linux-musl-libgfortran3.tar.gz"
+[[HOHQMesh]]
+arch = "x86_64"
+git-tree-sha1 = "ae9e8eb1080d3b44dfd3738249e8adc68cc1cb94"
+libc = "musl"
+libgfortran_version = "4.0.0"
+os = "linux"
+
+    [[HOHQMesh.download]]
+    sha256 = "a2a54a35e032fc924837d61b9e9e2241c17163dce847a68ec8ad70ee416dceab"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.x86_64-linux-musl-libgfortran4.tar.gz"
+[[HOHQMesh]]
+arch = "x86_64"
+git-tree-sha1 = "7c50148b1a8fe9a7d2328d43d8fc7c3f5f7ecdd6"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[HOHQMesh.download]]
-    sha256 = "73221170994897a9d6fd02417983429937bd5cc33a6f955ad70283454f9acf99"
-    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.5.5+0/HOHQMesh.v1.5.5.x86_64-linux-musl-libgfortran5.tar.gz"
+    sha256 = "f30da6f29f38015723fad00ae7649cc39355b257c0b97d016db1ec8e34e61ddb"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.x86_64-linux-musl-libgfortran5.tar.gz"
 [[HOHQMesh]]
 arch = "x86_64"
-git-tree-sha1 = "507e9da813ce42eb17b35b6f63e93a8b04ece58a"
+git-tree-sha1 = "5ccab06f788de3ae88a76db89072159ccc18891f"
+libgfortran_version = "3.0.0"
+os = "freebsd"
+
+    [[HOHQMesh.download]]
+    sha256 = "ba8d99f07ce2215c5cafb8dcc89fb69e22179383158302dabbf540be9a7b91e5"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.x86_64-unknown-freebsd-libgfortran3.tar.gz"
+[[HOHQMesh]]
+arch = "x86_64"
+git-tree-sha1 = "a2cefbf064f196d1226ad53fa499c61181f86622"
+libgfortran_version = "4.0.0"
+os = "freebsd"
+
+    [[HOHQMesh.download]]
+    sha256 = "ff00d2f303a2ec82fca6ea99132e03ec3ee8a40c3c4a9aa386b61fe71fb6908a"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.x86_64-unknown-freebsd-libgfortran4.tar.gz"
+[[HOHQMesh]]
+arch = "x86_64"
+git-tree-sha1 = "90faba3c858fd1746c55d0da401e2c3091e352a4"
 libgfortran_version = "5.0.0"
 os = "freebsd"
 
     [[HOHQMesh.download]]
-    sha256 = "b53be554b3f97573eeee1ace07b3f99402f82d9c61b0204e2510855be3915442"
-    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.5.5+0/HOHQMesh.v1.5.5.x86_64-unknown-freebsd-libgfortran5.tar.gz"
+    sha256 = "2dc48019f238aa114706262e4264a6e9ebb20023dc1a1535f249c2c3e2c69e57"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.x86_64-unknown-freebsd-libgfortran5.tar.gz"
 [[HOHQMesh]]
 arch = "x86_64"
-git-tree-sha1 = "43880fbaec967751393285a6e63a9df3004d78f4"
+git-tree-sha1 = "ed6b4d4f3985036bc79d64be20d283c421a4dadd"
+libgfortran_version = "3.0.0"
+os = "windows"
+
+    [[HOHQMesh.download]]
+    sha256 = "8d8c9b37ac219a47674fe1afbd4a6e1e4b2e47cb82a49ce53ee12df163c43f94"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.x86_64-w64-mingw32-libgfortran3.tar.gz"
+[[HOHQMesh]]
+arch = "x86_64"
+git-tree-sha1 = "3bf495b159f7391450843023f171df57b7a1ed00"
+libgfortran_version = "4.0.0"
+os = "windows"
+
+    [[HOHQMesh.download]]
+    sha256 = "e4ece894cbce31320143e2e6c4ea3e7dd744c4ef629978da114cbf0bd92a3e82"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.x86_64-w64-mingw32-libgfortran4.tar.gz"
+[[HOHQMesh]]
+arch = "x86_64"
+git-tree-sha1 = "b99d9e9a66b157165b55d0c4701c7e2bdabedd8c"
 libgfortran_version = "5.0.0"
 os = "windows"
 
     [[HOHQMesh.download]]
-    sha256 = "c02ef2f4452bf5ab465a80da1f667ae8a79de87537489f70ac03a244ac549c24"
-    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.5.5+0/HOHQMesh.v1.5.5.x86_64-w64-mingw32-libgfortran5.tar.gz"
+    sha256 = "67869f636d2b98ed33c7a0076359020300b84cf2a929d534789dd86c85ea326b"
+    url = "https://github.com/JuliaBinaryWrappers/HOHQMesh_jll.jl/releases/download/HOHQMesh-v1.6.0+0/HOHQMesh.v1.6.0.x86_64-w64-mingw32-libgfortran5.tar.gz"
